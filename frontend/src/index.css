@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #060913;
+    color: #F1F5F9;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  /* Custom futuristic scrollbar */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0B0F19;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1E293B;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #00F2FE;
+  }
+}
+
+.glow-border {
+  border: 1px solid rgba(0, 242, 254, 0.25);
+  box-shadow: 0 0 15px -3px rgba(0, 242, 254, 0.15);
+}
+
+.glow-border:hover {
+  border-color: rgba(0, 242, 254, 0.5);
+  box-shadow: 0 0 20px -2px rgba(0, 242, 254, 0.3);
+}
+
+.glass-panel {
+  background: rgba(14, 21, 38, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(30, 41, 59, 0.8);
+}
+
+@keyframes pulse-cyan {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.05); }
+}
+
+.animate-pulse-cyan {
+  animation: pulse-cyan 2.5s infinite ease-in-out;
+}
